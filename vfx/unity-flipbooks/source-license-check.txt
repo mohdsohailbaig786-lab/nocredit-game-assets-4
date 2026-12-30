@@ -1,0 +1,6 @@
+== https://unity.com/blog/engine-platform/free-vfx-image-sequences-flipbooks (http bytes 578344)
+Education Grant License
+It is not so common to have either resources or budget to author smoke, fire and explosion flipbooks in video game industry. Here are some image sequences we want to share with you under CC0 license. 
+CC0 license
+*, or already assembled flipbook texture sheets (done by us using this same tool).
+Copyright © 2026 Unity Technologies
