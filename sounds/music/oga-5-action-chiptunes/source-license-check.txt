@@ -1,0 +1,8 @@
+Item: 5 Action Chiptunes (5 tracks, zip, 49.6 MB), composer Juhani Junkala
+Page URL: https://opengameart.org/content/5-chiptunes-action
+File source URL: https://opengameart.org/sites/default/files/5%20Action%20Chiptunes%20By%20Juhani%20Junkala.zip
+License seen on the page: CC0
+Also on the page: "5 tracks, all seamlessly looping!"
+Zip INFO.txt: "released under CC0 creative commons license"
+Page author field: SubspaceAudio (uploader); composer named in file name and INFO.txt
+Date checked: 2026-12-31
