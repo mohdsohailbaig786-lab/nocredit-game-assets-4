@@ -5,6 +5,8 @@ Free game assets for games. Every item was checked on its own page on 2026-12-30
 ## Folders
 
 - sounds/ : UI clicks, interface sounds, ambience, footsteps
+- sounds/music/ : 5 action chiptunes (zip, CC0)
+- sounds/ambient/ : scifi city ambient loop, ambient bird sounds (CC0)
 - models/ : animated characters, nature kit, low poly nature
 - textures/ : backplates, marble tiles, brick texture (2K)
 - hdris/ : forest HDRI environments (EXR)

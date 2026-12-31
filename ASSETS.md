@@ -2,6 +2,8 @@
 
 Check date for every item: 2026-12-30. Every item was opened on its own page (or its source license page) before it was kept. Only CC0 or public domain items are here.
 
+The three items in sounds/music/ and sounds/ambient/ were checked on 2026-12-31 (see the date in each row and in each folder's source-license-check.txt).
+
 Columns: item, folder, file source URL, item page URL, license text found.
 
 ## sounds/
@@ -13,6 +15,9 @@ Columns: item, folder, file source URL, item page URL, license text found.
 | Forest Ambience (mp3), 716 KB | sounds/oga-forest-ambience/ | https://opengameart.org/sites/default/files/Forest_Ambience.mp3 | https://opengameart.org/content/forest-ambience | Page: "License(s): CC0" |
 | Dark cavern ambient 001 and 002 (ogg), 1.7 MB each | sounds/oga-dark-cavern-ambient/ | https://opengameart.org/sites/default/files/dark_cavern_ambient_001.ogg and ..._002.ogg | https://opengameart.org/content/dark-cavern-ambient | Page: "License(s): CC0" |
 | Steps in wood floor (wav), 614 KB | sounds/oga-steps-in-wood-floor/ | https://opengameart.org/sites/default/files/steps%20in%20wood%20floor.wav | https://opengameart.org/content/steps-in-wood-floor | Page: "License(s): CC0" |
+| 5 Action Chiptunes (music, zip with 5 looping WAV tracks, composer Juhani Junkala), 49.6 MB | sounds/music/oga-5-action-chiptunes/ | https://opengameart.org/sites/default/files/5%20Action%20Chiptunes%20By%20Juhani%20Junkala.zip | https://opengameart.org/content/5-chiptunes-action | Page: "License(s): CC0". Zip INFO.txt: "released under CC0 creative commons license". Checked 2026-12-31 |
+| Scifi City - Ambient Loop (ogg), 165.1 KB, uploader TinyWorlds | sounds/ambient/oga-scifi-city-ambient-loop/ | https://opengameart.org/sites/default/files/busy_cyberworld.ogg | https://opengameart.org/node/82668 | Page: "License(s): CC0", "CC0 Audio - Uploader: TinyWorlds". Checked 2026-12-31 |
+| Ambient Bird Sounds (ogg), 544.7 KB, author isaiah658 | sounds/ambient/oga-ambient-bird-sounds/ | https://opengameart.org/sites/default/files/birds-isaiah658_0.ogg | https://opengameart.org/content/ambient-bird-sounds | Page: "License(s): CC0". Page notice: "Credit to isaiah658 is not needed but is appreciated." Checked 2026-12-31 |
 
 ## sprites/
 
@@ -56,6 +61,7 @@ Columns: item, folder, file source URL, item page URL, license text found.
 
 - Freesound "rain" (sound 518863): https://freesound.org/people/idomusics/sounds/518863/ . The download link returned a sign-in page, so it was not downloaded.
 - Freesound "melancholic rain ambient" (sound 887396): https://freesound.org/people/bassimat/sounds/887396/ . The download link returned a sign-in page, so it was not downloaded.
+- Freesound "Piano & Rain" (checked 2026-12-31): Freesound needs a sign-in to download, so it was skipped and is not in this repo.
 
 ## Skipped as duplicates of nocredit-game-assets, -2 or -3
 
